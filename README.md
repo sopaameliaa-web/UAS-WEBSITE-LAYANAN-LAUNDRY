@@ -45,7 +45,7 @@ AJAX tidak berjalan jika `index.html` dibuka langsung (`file://`), jadi gunakan 
 3. Buka `http://localhost:8000`.
 
 ## Tautan
-- Website: **[ISI LINK GITHUB PAGES]**
+- Website: **[(https://sopaameliaa-web.github.io/UAS-WEBSITE-LAYANAN-LAUNDRY/)]**
 - Video tutorial: **[https://drive.google.com/drive/folders/1sH8dNNzXy-RRBicMnPIjxN1BdZjp2xYc?usp=sharing]**
 
 ## Screenshot
