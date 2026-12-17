@@ -1,0 +1,10 @@
+[
+  {"id":"kiloan","icon":"👕","nama":"Cuci Kiloan","kategori":"reguler","harga":7000,"satuan":"kg","estimasi":"2 hari","jam":48,"deskripsi":"Cuci, kering, dan lipat untuk pakaian harian."},
+  {"id":"setrika","icon":"👔","nama":"Cuci + Setrika","kategori":"reguler","harga":9000,"satuan":"kg","estimasi":"2 hari","jam":48,"deskripsi":"Dicuci lalu disetrika rapi dan wangi."},
+  {"id":"setrika-saja","icon":"♨️","nama":"Setrika Saja","kategori":"reguler","harga":5000,"satuan":"kg","estimasi":"1 hari","jam":24,"deskripsi":"Pakaian bersih dari rumah, kami setrikakan."},
+  {"id":"express","icon":"⚡","nama":"Express 6 Jam","kategori":"cepat","harga":14000,"satuan":"kg","estimasi":"6 jam","jam":6,"deskripsi":"Selesai di hari yang sama untuk kebutuhan mendesak."},
+  {"id":"selimut","icon":"🛏️","nama":"Selimut dan Bed Cover","kategori":"satuan","harga":25000,"satuan":"pcs","estimasi":"3 hari","jam":72,"deskripsi":"Dicuci terpisah dan dikeringkan sampai benar-benar kering."},
+  {"id":"sepatu","icon":"👟","nama":"Cuci Sepatu","kategori":"satuan","harga":35000,"satuan":"pasang","estimasi":"3 hari","jam":72,"deskripsi":"Dibersihkan manual, aman untuk sneakers dan sepatu kulit."},
+  {"id":"gorden","icon":"🪟","nama":"Cuci Gorden","kategori":"satuan","harga":20000,"satuan":"pcs","estimasi":"3 hari","jam":72,"deskripsi":"Gorden bersih tanpa susut dan tetap rapi saat dipasang."},
+  {"id":"jas","icon":"🧥","nama":"Dry Clean Jas","kategori":"satuan","harga":45000,"satuan":"pcs","estimasi":"4 hari","jam":96,"deskripsi":"Perawatan khusus untuk jas, blazer, dan gaun."}
+]

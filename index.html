@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amelia Laundry | Layanan, Harga, dan Pemesanan Online</title>
+  <meta name="description" content="Amelia Laundry: cuci kiloan, express, sepatu, selimut, dan dry clean. Lihat harga dan estimasi, lalu pesan jemput online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wadah bar">
+      <a class="brand" href="#beranda">Amelia Laundry</a>
+      <nav aria-label="Navigasi utama">
+        <a href="#layanan-section">Layanan</a><a href="#harga">Harga</a><a href="#cara">Cara Kerja</a>
+        <a href="#pesan">Pesan</a><a href="#pesanan">Pesanan</a><a href="#faq">FAQ</a><a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero-wrap">
+      <span class="gelembung"></span><span class="gelembung"></span><span class="gelembung"></span><span class="gelembung"></span><span class="gelembung"></span>
+      <div class="wadah hero">
+        <div>
+          <p class="pill">Jemput dan antar gratis radius 3 km</p>
+          <h1>Cucian bersih, wangi, dan tepat waktu.</h1>
+          <p class="lead">Amelia Laundry mengurus pakaian, sepatu, sampai selimut Anda. Lihat harga dan estimasi selesai dulu, pilih beberapa layanan sekaligus, lalu pesan jemput dari rumah.</p>
+          <div class="aksi"><a class="btn" href="#pesan">Pesan sekarang</a><a class="btn garis" href="#harga">Lihat daftar harga</a></div>
+          <ul class="angka">
+            <li><strong>6 jam</strong> layanan express</li>
+            <li><strong>Rp5.000</strong> mulai dari per kg</li>
+            <li><strong>07.00-20.00</strong> buka tiap hari</li>
+          </ul>
+        </div>
+        <svg viewBox="0 0 240 240" role="img" aria-label="Ilustrasi mesin cuci">
+          <rect x="30" y="20" width="180" height="200" rx="26" fill="#fff"/>
+          <rect x="30" y="20" width="180" height="46" rx="26" fill="#efe5d0"/>
+          <circle cx="62" cy="43" r="8" fill="#e8a33d"/><circle cx="90" cy="43" r="8" fill="#2f6b5a"/>
+          <circle cx="120" cy="140" r="60" fill="#2f6b5a"/><circle cx="120" cy="140" r="46" fill="#efe5d0"/>
+          <path d="M76 145q11-14 22 0t22 0 22 0 22 0" fill="none" stroke="#2f6b5a" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="104" cy="118" r="6" fill="#fff"/><circle cx="142" cy="165" r="9" fill="#fff"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="bagian alt" aria-labelledby="judul-unggul">
+      <div class="wadah">
+        <h2 id="judul-unggul">Kenapa memilih Amelia Laundry</h2>
+        <div class="grid empat">
+          <article class="info"><h3>Tepat waktu</h3><p>Estimasi selesai ditampilkan sebelum Anda memesan, dan kami tepati.</p></article>
+          <article class="info"><h3>Harga transparan</h3><p>Semua harga tertera di halaman ini. Tidak ada biaya tersembunyi.</p></article>
+          <article class="info"><h3>Pakaian dipisah</h3><p>Putih dan berwarna dicuci terpisah, bahan halus ditangani khusus.</p></article>
+          <article class="info"><h3>Jemput dan antar</h3><p>Gratis untuk radius 3 km dari outlet, sesuai jadwal pilihan Anda.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="layanan-section" class="bagian" aria-labelledby="judul-layanan">
+      <div class="wadah">
+        <h2 id="judul-layanan">Layanan kami</h2>
+        <p>Klik <em>Tambah ke pesanan</em> pada layanan yang Anda butuhkan. Satu pesanan boleh berisi banyak layanan.</p>
+        <p id="status-data" class="status" role="status">Memuat daftar layanan...</p>
+        <div class="filter" role="group" aria-label="Filter layanan">
+          <button class="chip aktif" data-kategori="semua">Semua</button>
+          <button class="chip" data-kategori="reguler">Reguler</button>
+          <button class="chip" data-kategori="cepat">Cepat</button>
+          <button class="chip" data-kategori="satuan">Satuan</button>
+        </div>
+        <div id="daftar-layanan" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="harga" class="bagian alt" aria-labelledby="judul-harga">
+      <div class="wadah">
+        <h2 id="judul-harga">Daftar harga dan estimasi</h2>
+        <div class="tabel-wrap">
+          <table>
+            <thead><tr><th>Layanan</th><th>Harga</th><th>Satuan</th><th>Estimasi selesai</th></tr></thead>
+            <tbody id="tabel-harga"><tr><td colspan="4" class="kosong">Memuat harga...</td></tr></tbody>
+          </table>
+        </div>
+        <p class="catatan">Estimasi dihitung sejak cucian dijemput. Pesanan campuran selesai sesuai layanan yang paling lama.</p>
+      </div>
+    </section>
+
+    <section id="cara" class="bagian" aria-labelledby="judul-cara">
+      <div class="wadah">
+        <h2 id="judul-cara">Cara memesan</h2>
+        <ol class="langkah">
+          <li><h3>Pilih layanan</h3><p>Tambahkan satu atau beberapa layanan beserta jumlahnya.</p></li>
+          <li><h3>Isi data dan jadwal</h3><p>Nama, telepon, email, dan tanggal jemput.</p></li>
+          <li><h3>Kami jemput</h3><p>Petugas datang pada tanggal yang Anda pilih.</p></li>
+          <li><h3>Terima cucian</h3><p>Cucian bersih diantar, bayar tunai atau transfer.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="pesan" class="bagian alt" aria-labelledby="judul-pesan">
+      <div class="wadah">
+        <h2 id="judul-pesan">Pesan jemput</h2>
+        <form id="form-pesan" novalidate>
+          <fieldset class="lebar">
+            <legend>1. Pilih layanan (bisa lebih dari satu)</legend>
+            <div id="pilih-layanan" class="pilih" role="radiogroup" aria-label="Pilih layanan"><p class="kosong">Memuat layanan...</p></div>
+            <div class="baris-tambah">
+              <div class="field"><label for="jumlah">Jumlah (<span id="satuan">kg</span>)</label>
+                <input id="jumlah" type="number" min="0.5" step="0.5" value="1"></div>
+              <button class="btn biru" type="button" id="btn-tambah">Tambah layanan</button>
+            </div>
+            <small class="error" id="err-keranjang"></small>
+            <ul id="keranjang" class="keranjang"></ul>
+          </fieldset>
+
+          <fieldset class="lebar kolom2">
+            <legend>2. Data pemesan</legend>
+            <div class="field"><label for="nama">Nama lengkap <span aria-hidden="true">*</span></label>
+              <input id="nama" type="text" autocomplete="name"><small class="error" id="err-nama"></small></div>
+            <div class="field"><label for="telepon">Nomor telepon <span aria-hidden="true">*</span></label>
+              <input id="telepon" type="tel" placeholder="08123456789" autocomplete="tel"><small class="error" id="err-telepon"></small></div>
+            <div class="field"><label for="email">Email <span aria-hidden="true">*</span></label>
+              <input id="email" type="email" autocomplete="email"><small class="error" id="err-email"></small></div>
+            <div class="field"><label for="tanggal">Tanggal jemput <span aria-hidden="true">*</span></label>
+              <input id="tanggal" type="date"><small class="error" id="err-tanggal"></small></div>
+            <div class="field lebar"><label for="alamat">Alamat jemput <span aria-hidden="true">*</span></label>
+              <input id="alamat" type="text" autocomplete="street-address"><small class="error" id="err-alamat"></small></div>
+            <div class="field lebar"><label for="catatan">Catatan (opsional)</label>
+              <textarea id="catatan" rows="2" maxlength="200" placeholder="Contoh: pisahkan baju putih"></textarea></div>
+          </fieldset>
+
+          <div class="ringkas lebar" aria-live="polite">
+            <p>Estimasi selesai: <strong id="est-hari">-</strong></p>
+            <p>Perkiraan biaya: <strong id="est-biaya">Rp0</strong></p>
+          </div>
+          <div class="lebar aksi">
+            <button class="btn" type="submit">Kirim pesanan</button>
+            <button class="btn sekunder" type="reset" id="btn-reset">Kosongkan formulir</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="pesanan" class="bagian" aria-labelledby="judul-pesanan">
+      <div class="wadah">
+        <h2 id="judul-pesanan">Pesanan Anda (<span id="jumlah-pesanan">0</span>)</h2>
+        <div class="tabel-wrap">
+          <table>
+            <thead><tr><th>Nama</th><th>Layanan</th><th>Jemput</th><th>Biaya</th><th>Aksi</th></tr></thead>
+            <tbody id="isi-tabel"></tbody>
+          </table>
+        </div>
+        <p>Total semua pesanan: <strong id="total-biaya">Rp0</strong></p>
+      </div>
+    </section>
+
+    <section id="ulasan" class="bagian alt" aria-labelledby="judul-testi">
+      <div class="wadah">
+        <h2 id="judul-testi">Ulasan pelanggan</h2>
+        <div id="daftar-ulasan" class="grid tiga"></div>
+        <form id="form-ulasan" novalidate>
+          <h3>Tulis ulasan Anda</h3>
+          <div class="kolom2">
+            <div class="field"><label for="u-nama">Nama</label><input id="u-nama" type="text" autocomplete="name"><small class="error" id="err-u-nama"></small></div>
+            <div class="field"><label for="u-rating">Rating</label>
+              <select id="u-rating"><option value="">Pilih rating</option><option value="5">5 - Sangat puas</option><option value="4">4 - Puas</option><option value="3">3 - Cukup</option><option value="2">2 - Kurang</option><option value="1">1 - Buruk</option></select>
+              <small class="error" id="err-u-rating"></small></div>
+          </div>
+          <div class="field"><label for="u-komentar">Ulasan</label><textarea id="u-komentar" rows="3" maxlength="200" placeholder="Ceritakan pengalaman Anda"></textarea><small class="error" id="err-u-komentar"></small></div>
+          <div class="aksi"><button class="btn" type="submit">Kirim ulasan</button></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="bagian" aria-labelledby="judul-faq">
+      <div class="wadah">
+        <h2 id="judul-faq">Pertanyaan umum</h2>
+        <article class="faq-item"><h3><button class="faq-tombol" aria-expanded="false">Apakah ada biaya jemput?</button></h3><p class="faq-isi" hidden>Jemput dan antar gratis untuk radius 3 km dari outlet. Di luar itu, biaya mengikuti jarak.</p></article>
+        <article class="faq-item"><h3><button class="faq-tombol" aria-expanded="false">Bagaimana jika pakaian luntur?</button></h3><p class="faq-isi" hidden>Pakaian berwarna dipisah. Jika ada bahan berisiko luntur, kami menghubungi Anda sebelum mencuci.</p></article>
+        <article class="faq-item"><h3><button class="faq-tombol" aria-expanded="false">Bisa bayar di tempat?</button></h3><p class="faq-isi" hidden>Bisa. Bayar tunai atau transfer saat cucian diantar.</p></article>
+        <article class="faq-item"><h3><button class="faq-tombol" aria-expanded="false">Bagaimana jika cucian hilang atau rusak?</button></h3><p class="faq-isi" hidden>Kami mengganti sesuai ketentuan: maksimal 10 kali biaya layanan item tersebut.</p></article>
+        <article class="faq-item"><h3><button class="faq-tombol" aria-expanded="false">Bisa pesan banyak layanan sekaligus?</button></h3><p class="faq-isi" hidden>Bisa. Tambahkan layanan satu per satu di formulir, lalu kirim sebagai satu pesanan.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontak">
+    <div class="berjalan" role="marquee" aria-label="Info layanan Amelia Laundry"><div class="lintasan"><span>Cuci kiloan mulai Rp7.000/kg &bull; Express selesai 6 jam &bull; Jemput dan antar gratis radius 3 km &bull; Buka setiap hari 07.00-20.00 &bull; Cuci sepatu, selimut, gorden, dan dry clean jas &bull; Pesan online, cetak struk sebagai bukti &bull; </span><span aria-hidden="true">Cuci kiloan mulai Rp7.000/kg &bull; Express selesai 6 jam &bull; Jemput dan antar gratis radius 3 km &bull; Buka setiap hari 07.00-20.00 &bull; Cuci sepatu, selimut, gorden, dan dry clean jas &bull; Pesan online, cetak struk sebagai bukti &bull; </span></div></div>
+    <div class="wadah kolom-foot">
+      <div><h3>Amelia Laundry</h3><p>Jl. Melati No. 24, Banten</p></div>
+      <div><h3>Jam buka</h3><p>Setiap hari 07.00-20.00</p></div>
+      <div><h3>Hubungi kami</h3><p><a href="https://wa.me/6281234567890">WhatsApp 0812-3456-7890</a></p><p><a href="mailto:halo@amelialaundry.id">halo@amelialaundry.id</a></p></div>
+    </div>
+    <p class="hakcipta">SOPA AMELIA - 241091700380 - 05SISE003 - Proyek UAS Pemrograman Web 1, No absen 24.</p>
+  </footer>
+
+  <dialog id="dialog-struk" aria-labelledby="judul-struk">
+    <h2 id="judul-struk" class="no-print">Struk pemesanan</h2>
+    <div id="struk-isi" class="struk"></div>
+    <div class="aksi no-print">
+      <button class="btn" id="struk-cetak" type="button">Cetak struk</button>
+      <button class="btn sekunder" id="struk-tutup" type="button">Tutup</button>
+    </div>
+  </dialog>
+
+  <div id="toast-area" aria-live="polite"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/interaksi.js"></script>
+</body>
+</html>
